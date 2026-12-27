@@ -1,0 +1,23 @@
+{
+ "schemaVersion": 1,
+ "id": "incursion",
+ "version": "1.0.0",
+ "name": "Incursión",
+ "description": "Otra Tierra se acerca. Tienes 8 horas.",
+ "license": "MIT",
+ "environment": "*",
+ "entrypoints": {
+  "main": [
+   "com.incursion.IncursionMod"
+  ],
+  "client": [
+   "com.incursion.client.IncursionClient"
+  ]
+ },
+ "depends": {
+  "fabricloader": ">=0.15.0",
+  "minecraft": "1.20.1",
+  "java": ">=17",
+  "fabric-api": "*"
+ }
+}
